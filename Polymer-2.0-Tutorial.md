@@ -1,6 +1,7 @@
 # Polymer 2.0 Tutorial
 Polymer is library that provides a set of features for creating custom elements.
-` <dom-module id="x-custom">
+```html
+ <dom-module id="x-custom">
       <!-- Optional shadow DOM template -->
       <template>
         <style>
@@ -39,4 +40,5 @@ Polymer is library that provides a set of features for creating custom elements.
         customElements.define(XCustom.is, XCustom);
       </script>
 
-    </dom-module>`
+    </dom-module>
+```
