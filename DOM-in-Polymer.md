@@ -1,4 +1,5 @@
-` <dom-module id="x-custom">
+`
+ <dom-module id="x-custom">
       <!-- Optional shadow DOM template -->
       <template>
         <style>
@@ -37,4 +38,5 @@
         customElements.define(XCustom.is, XCustom);
       </script>
 
-    </dom-module>`
+    </dom-module>
+`
